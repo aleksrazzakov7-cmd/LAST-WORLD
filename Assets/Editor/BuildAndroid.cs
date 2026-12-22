@@ -8,8 +8,8 @@ public static class BuildAndroid
     [MenuItem("LAST WORLD/Build Android APK")]
     public static void Build()
     {
-        const string output = "Build/LAST-WORLD.apk";
-        Directory.CreateDirectory("Build");
+        const string output = "build/Android/LAST-WORLD.apk";
+        Directory.CreateDirectory("build/Android");
 
         var scenes = new[] { "Assets/Scenes/Main.unity" };
         foreach (var scene in scenes)
