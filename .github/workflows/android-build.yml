@@ -44,6 +44,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: LAST-WORLD-ANDROID-APK
-          path: build/Android/Build/LAST-WORLD.apk
+          path: build/Android/LAST-WORLD.apk
           if-no-files-found: error
           retention-days: 14
